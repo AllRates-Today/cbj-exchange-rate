@@ -32,18 +32,18 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by Central Bank of Jordan — 10 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by Central Bank of Jordan — 10 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| CHF | JOD | buy | 0.81755 |
-| CHF | JOD | sell | 0.82443 |
-| EUR | JOD | buy | 0.75551 |
-| EUR | JOD | sell | 0.76048 |
-| GBP | JOD | buy | 0.90256 |
-| GBP | JOD | sell | 0.90852 |
-| JPY | JOD | buy | 0.0043462 |
-| JPY | JOD | sell | 0.004387 |
+| CHF | JOD | buy | 0.81717 |
+| CHF | JOD | sell | 0.82233 |
+| EUR | JOD | buy | 0.75473 |
+| EUR | JOD | sell | 0.75899 |
+| GBP | JOD | buy | 0.90355 |
+| GBP | JOD | sell | 0.90944 |
+| JPY | JOD | buy | 0.0043478 |
+| JPY | JOD | sell | 0.0043684 |
 | USD | JOD | buy | 0.708 |
 | USD | JOD | sell | 0.71 |
 
